@@ -1,0 +1,61 @@
+Incident Review INC-2024-04: SM-140 depth mislabelling
+
+Summary
+
+This review describes incident INC-2024-04, SM-140 depth mislabelling. The incident began on 16 April 2024 and affected the SM-140. It was classified as severity 2. The review follows the standard format so that incidents can be compared, and it looks for weaknesses in systems and processes rather than for someone to blame.
+
+Impact
+
+INC-2024-04 lasted 9 days. INC-2024-04 affected 12 customers. Customers noticed missing or misleading information and several contacted support to ask whether their own equipment was at fault. The support team prepared a standard answer within the first hours and published updates on the status page. Service credits for INC-2024-04 came to 15,700 euros.
+
+Scope of this review
+
+The review of INC-2024-04 covers the period from the first abnormal signal until the last corrective change was confirmed. It is based on system logs, messages exchanged during the response, and interviews with the people involved. It does not cover commercial discussions with individual customers, which are handled by account managers. Technical details that could help an attacker have been left out of this version and are kept in a restricted annex.
+
+Detection
+
+INC-2024-04 was first detected through an agronomy partner. The team considered whether it could have been noticed sooner. Existing monitoring looked at the overall volume of messages, which stayed within normal limits for some time and so did not raise an alarm. The question of earlier detection is addressed in the actions below.
+
+Contributing factors
+
+Several conditions made the problem more likely or made it worse. Documentation had not kept pace with changes made during the previous year. Ownership of one component was unclear after a reorganisation. Tests covered the usual cases well but not the rare combination that occurred here. None of these factors would have been enough alone, and removing any one of them might have prevented the incident or shortened it considerably.
+
+Root cause
+
+The root cause of INC-2024-04 was a reversed connector that swapped the 20 and 100 centimetre sensors. The weakness had existed for some time before it caused visible problems. Earlier reviews had examined neighbouring parts of the system but had not asked the specific question that would have exposed it. Nobody acted carelessly, and the same mistake could have been made by any team working with the information that was available.
+
+Communication
+
+A single person was responsible for messages to customers throughout the response. Drafts were checked by an engineer for accuracy and by support for clarity. Customers with a dedicated contact were called directly. Internal updates were posted in one channel so that nobody had to search for the current status. Afterwards, customers were invited to comment on how they had been informed, and their remarks have been included in the list of improvements.
+
+Response
+
+The operations centre in Aldwick opened a call and assigned an incident lead. The lead kept a written timeline, which forms the basis of this review. Two possible explanations were ruled out before the real one was found. The team compared healthy and unhealthy cases side by side, formed a hypothesis and confirmed it in a test environment before changing anything in production. Customers were told when the service was stable and again when the review was finished.
+
+Resolution
+
+INC-2024-04 was resolved by keying the connector so that it fits only one way. The change was verified for two weeks before the incident was formally closed. A temporary workaround used during the incident was removed afterwards so that it would not become permanent.
+
+Risk of recurrence
+
+The team assessed whether the same thing could happen again or could happen elsewhere. Similar components were checked, and those that shared the weakness were corrected in the same way. The remaining risk is considered low. It is not zero, because the platform continues to change and new combinations will appear. The assessment will be repeated if a related component is replaced or if a similar signal is seen.
+
+What went well
+
+Communication between engineering and support was quick and factual. The decision log made it easy to hand over between shifts. Customers said that they valued direct explanations, even when the news was unwelcome. The rollback procedure was followed as documented and needed no improvisation.
+
+Lessons for other teams
+
+Three lessons apply beyond this case. First, a system that reports no errors is not necessarily healthy, so checks should confirm that the expected result is actually produced. Second, anything that expires, fills up or drifts needs an owner and a reminder. Third, writing down what was ruled out is as useful as writing down what was found, because it saves the next person from repeating the same work. These lessons were presented at the engineering forum and have been added to the onboarding material.
+
+What could be better
+
+The first update to customers took longer than the target. The runbook listed a contact who had changed roles. Some measurements needed for the analysis were available only to two people. The team agreed that knowledge held by so few people is a risk in its own right and added it to the risk register.
+
+Classification and records
+
+This document is classified as internal. It may be shared with affected customers on request after review by the support manager. The timeline, the logs and the interview notes are stored with the incident record. Corrections to the document are made openly, with a note of what was changed and why. Anyone who believes that something important is missing should contact the operations centre in Aldwick.
+
+Actions
+
+The owner of the follow-up actions for INC-2024-04 is Rafael Okonjo. Progress is reported at the monthly reliability meeting until every action is closed. Actions include updating the runbook, adding a targeted alert, and sharing a short summary with all engineering teams. A follow-up check after three months confirms that the changes are still in place and working.

@@ -1,0 +1,34 @@
+# Named RAG configurations. ACTIVE_PIPELINE selects the one that serves queries.
+# Chunk sizes and overlaps are in tokens. 51 is 10% of 512, as in the experiment grid.
+
+# Plain vector search: the reference point for every experiment, and what serves queries until an
+# experiment confirms something better.
+baseline:
+  chunk_size: 512
+  chunk_overlap: 51
+  top_k: 5
+  mode: vector
+
+# Best retrieval of 128 configurations (reports/experiments). Better retrieval is confirmed on
+# held-out questions; better answers are not yet. Try it with ACTIVE_PIPELINE=hybrid.
+hybrid:
+  chunk_size: 768
+  chunk_overlap: 154
+  top_k: 3
+  mode: hybrid
+  candidate_k: 20
+  bm25_weight: 0.5
+  vector_weight: 0.5
+  rrf_k: 60
+
+# The same with a cross-encoder. Slower, and no better on the evaluation corpus.
+hybrid_rerank:
+  chunk_size: 768
+  chunk_overlap: 154
+  top_k: 3
+  mode: hybrid
+  candidate_k: 20
+  bm25_weight: 0.5
+  vector_weight: 0.5
+  rrf_k: 60
+  rerank: true

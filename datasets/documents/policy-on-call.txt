@@ -1,0 +1,53 @@
+Support and On-Call Policy
+
+Purpose
+
+Customers depend on measurements at all hours. This policy defines how quickly Norvane Instruments responds to support requests and how the engineers who respond are scheduled and compensated. It covers the cloud platform and connected products.
+
+Definitions
+
+In the Support and On-Call Policy, the word employee means anyone with an employment contract, whether permanent or temporary. Contractor means a person who works for the company under another kind of agreement. Manager means the person who approves the time sheet of an employee. Site means any building used by the company, including rented space. Working day means Monday to Friday, apart from public holidays at the place where the person normally works.
+
+Severity levels
+
+Severity 1 means that measurements are being lost or that data has been exposed. Severity 2 means that a major function is impaired for several customers. Severity 3 covers everything else that affects normal use. The operations centre sets the initial severity and may change it as more is learned.
+
+Roles
+
+Managers make sure that their teams know this policy and have what they need in order to follow it. The policy owner keeps the text up to date, answers questions and reports on how well it works. The people team helps when a situation affects employment terms. Employees are expected to read the policy when they join, to ask when something is unclear and to say so when a rule does not work in practice.
+
+Response times
+
+The response target is 15 minutes for severity 1, 2 hours for severity 2 and one working day for severity 3. Severity 1 updates are posted on the status page every 45 minutes until service is restored. A senior engineer joins every severity 1 incident that is not mitigated within one hour.
+
+Exceptions
+
+No policy can foresee every situation. An exception may be granted when following the rule would be unreasonable and when the purpose of the rule can be met in another way. Requests are made in writing and state the reason and the period. The policy owner decides together with the manager and keeps a record. Repeated requests for the same exception are treated as a sign that the rule itself should be changed.
+
+Breaches
+
+Most mistakes are made in good faith and are resolved with a conversation. Deliberate or repeated breaches can lead to disciplinary measures, which follow the procedure agreed with employee representatives. People who report a concern honestly are protected against any disadvantage, even when the concern turns out to be mistaken. Reports can be made to a manager, to the people team or anonymously through the external reporting line.
+
+Rota
+
+Each on-call shift lasts seven days and starts on Tuesday at 10:00. Nobody is on call for more than one week in four. A secondary engineer is always available. Swaps are agreed between engineers and recorded in the rota at least 24 hours ahead.
+
+Relationship to other rules
+
+This policy applies together with national law, collective agreements and the code of conduct. Where they differ, the rule that gives employees better protection takes precedence. Local instructions may add detail but may not contradict this policy. Translations are provided for convenience, and the English text is decisive if a translation is unclear.
+
+Compensation
+
+Engineers receive 280 euros for each week on call, plus paid time for every call-out with a minimum of one hour. Anyone called out between 23:00 and 06:00 starts work later the next day so that they have 11 hours of rest. Frequent call-outs are treated as a fault in the system and not as a normal part of the job.
+
+Review and changes
+
+The policy is reviewed once a year and whenever the law or the organisation changes in a relevant way. Proposed changes are published for comment for two weeks. Important changes are explained in the newsletter and in team meetings. Earlier versions are archived so that it is always possible to see which rule applied at a given time. Suggestions are welcome throughout the year and can be sent to the policy owner.
+
+Reviews after incidents
+
+Every severity 1 and severity 2 incident has a written review within ten working days. The review looks for causes in systems and processes rather than blaming people. Actions are assigned to a named owner and tracked until they are complete.
+
+Records
+
+Forms and decisions that belong to this policy are stored in the document system and not in personal folders or mailboxes. Access is limited to the people who need it for their work. Statistics about how the policy is used contain no names. Employees may ask at any time which records about them exist, and they may ask for mistakes to be corrected.

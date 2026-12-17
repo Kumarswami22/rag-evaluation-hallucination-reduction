@@ -1,0 +1,8 @@
+# Optional prices in USD per million tokens. Without an entry, cost is reported as unknown.
+# Prices change: copy current values from the provider's pricing page.
+#
+# models:
+#   gemini-2.5-flash:
+#     input_per_million: <price>
+#     output_per_million: <price>
+models: {}

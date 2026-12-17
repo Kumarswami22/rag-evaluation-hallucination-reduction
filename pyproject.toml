@@ -1,0 +1,38 @@
+[project]
+name = "rag-evaluation-hallucination-reduction"
+version = "0.1.0"
+description = "RAG platform with hybrid retrieval, hallucination detection and automated evaluation"
+requires-python = ">=3.12,<3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::pydantic.warnings.PydanticDeprecatedSince20",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    "B008", # FastAPI dependencies are declared as argument defaults
+    "SIM905", # word lists are easier to read as one string
+]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/corpus_*.py" = ["E501"] # long prose and data rows
+"scripts/build_dataset.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+plugins = ["pydantic.mypy"]
+check_untyped_defs = true
+disallow_untyped_defs = true
+warn_unused_ignores = true
+ignore_missing_imports = true
+explicit_package_bases = true
+files = ["app", "scripts"]

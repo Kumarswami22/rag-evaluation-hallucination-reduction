@@ -1,0 +1,58 @@
+# The optimisation experiment. Two stages keep it affordable:
+#   1. Retrieval sweep: every grid combination, scored against labelled evidence. No LLM calls.
+#   2. Answer stage: baseline and finalists only, with generation, hallucination checks, RAGAS
+#      and the judge.
+# Selection uses the dev split. Reported improvements use the test split.
+
+baseline: baseline # a name from pipelines.yaml
+
+grid: # starting points to explore, not assumed optima
+  chunk_sizes: [256, 512, 768, 1024]
+  overlap_ratios: [0.1, 0.2] # share of the chunk size
+  top_k: [3, 5, 8, 10]
+  strategies:
+    - { mode: vector }
+    - { mode: bm25 }
+    - { mode: hybrid }
+    - { mode: hybrid, rerank: true }
+
+# Ranks the sweep. Ties go to the configuration with less context, which is cheaper and gives
+# the model less to confuse.
+retrieval_objective:
+  weights:
+    retrieval.context_recall: 0.6
+    retrieval.context_precision: 0.4
+
+answer_stage:
+  enabled: true
+  finalists: 2 # with 1, the sweep winner goes straight to the test split
+  samples_per_category: null # null = all; a number gives a smaller stratified subset
+  judge: true
+  ragas_metrics:
+    - faithfulness
+    - answer_relevancy
+    - answer_correctness
+    - context_precision
+    - context_recall
+    - context_relevancy
+  relevancy_questions: 3
+
+# Ranks finalists. Faithfulness is a minority of the weight on purpose: a pipeline that refuses
+# everything is perfectly faithful and useless. Metrics that were not computed are left out and
+# the remaining weights are rescaled.
+answer_objective:
+  weights:
+    hallucination.faithfulness: 0.15
+    ragas.faithfulness: 0.15
+    ragas.answer_relevancy: 0.2
+    answer.key_fact_recall: 0.2
+    answer.abstention_correct: 0.1
+    retrieval.context_recall: 0.1
+    retrieval.context_precision: 0.1
+  # A candidate is rejected if it falls this far below the baseline on any of these.
+  max_drop:
+    ragas.answer_relevancy: 0.05
+    answer.key_fact_recall: 0.02
+    answer.abstention_correct: 0.05
+    retrieval.context_recall: 0.02
+    retrieval.context_precision: 0.05

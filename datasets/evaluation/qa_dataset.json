@@ -1,0 +1,1116 @@
+{
+  "name": "norvane-qa",
+  "version": "1.0",
+  "samples": [
+    {
+      "id": "factual-01",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How long does the battery of the SM-120 soil probe last?",
+      "ground_truth": "The SM-120 battery lasts 36 months at the default reporting interval of 15 minutes.",
+      "expected_documents": [
+        "product-sm-120.docx"
+      ],
+      "evidence": [
+        {
+          "document": "product-sm-120.docx",
+          "text": "The battery of the SM-120 lasts 36 months"
+        }
+      ],
+      "key_facts": [
+        [
+          "36 months",
+          "36-month",
+          "three years"
+        ]
+      ]
+    },
+    {
+      "id": "factual-02",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "Who is the lead engineer for the WX-700 weather station?",
+      "ground_truth": "Anselm Brandt is the lead engineer for the WX-700.",
+      "expected_documents": [
+        "product-wx-700.docx"
+      ],
+      "evidence": [
+        {
+          "document": "product-wx-700.docx",
+          "text": "The lead engineer for the WX-700 is Anselm Brandt"
+        }
+      ],
+      "key_facts": [
+        [
+          "Anselm Brandt"
+        ]
+      ]
+    },
+    {
+      "id": "factual-03",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "What caused the regional message backlog in August 2022?",
+      "ground_truth": "A disk filled up because log retention had been set to 90 days rather than 9.",
+      "expected_documents": [
+        "inc-2022-08.txt"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2022-08.txt",
+          "text": "a disk that filled because log retention was set to 90 days rather than 9"
+        }
+      ],
+      "key_facts": [
+        [
+          "disk"
+        ],
+        [
+          "90 days",
+          "90 rather than 9"
+        ]
+      ]
+    },
+    {
+      "id": "factual-04",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "When was the WL-220 tidal gauge released?",
+      "ground_truth": "The WL-220 was released on 29 August 2023.",
+      "expected_documents": [
+        "product-wl-220.docx"
+      ],
+      "evidence": [
+        {
+          "document": "product-wl-220.docx",
+          "text": "The WL-220 was released on 29 August 2023"
+        }
+      ],
+      "key_facts": [
+        [
+          "29 August 2023",
+          "August 29, 2023"
+        ]
+      ]
+    },
+    {
+      "id": "factual-05",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "How many people work at the Aldwick site?",
+      "ground_truth": "Aldwick employs 324 people.",
+      "expected_documents": [
+        "site-aldwick.txt"
+      ],
+      "evidence": [
+        {
+          "document": "site-aldwick.txt",
+          "text": "Aldwick employs 324 people"
+        }
+      ],
+      "key_facts": [
+        [
+          "324"
+        ]
+      ]
+    },
+    {
+      "id": "factual-06",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "What did the irrigation study with the Vellano Growers Cooperative find?",
+      "ground_truth": "Irrigation water use fell by 23 percent with no measurable loss of yield.",
+      "expected_documents": [
+        "study-fs-02.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "study-fs-02.pdf",
+          "text": "a 23 percent reduction in irrigation water with no measurable loss of yield"
+        }
+      ],
+      "key_facts": [
+        [
+          "23 percent",
+          "23%"
+        ]
+      ]
+    },
+    {
+      "id": "factual-07",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "Which product sold best in the fourth quarter of 2023?",
+      "ground_truth": "The AQ-350 was the best selling product in the fourth quarter of 2023.",
+      "expected_documents": [
+        "qbr-2023-q4.docx"
+      ],
+      "evidence": [
+        {
+          "document": "qbr-2023-q4.docx",
+          "text": "The best selling product in the fourth quarter of 2023 was the AQ-350"
+        }
+      ],
+      "key_facts": [
+        [
+          "AQ-350"
+        ]
+      ]
+    },
+    {
+      "id": "factual-08",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How many weeks of paid parental leave do new parents get?",
+      "ground_truth": "Every new parent receives 20 weeks of fully paid parental leave.",
+      "expected_documents": [
+        "policy-leave.docx"
+      ],
+      "evidence": [
+        {
+          "document": "policy-leave.docx",
+          "text": "Every new parent receives 20 weeks of fully paid parental leave"
+        }
+      ],
+      "key_facts": [
+        [
+          "20 weeks",
+          "twenty weeks"
+        ]
+      ]
+    },
+    {
+      "id": "factual-09",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "How long do customers have to return unused products for a full refund?",
+      "ground_truth": "Unused products can be returned within 45 days of delivery.",
+      "expected_documents": [
+        "policy-returns.md"
+      ],
+      "evidence": [
+        {
+          "document": "policy-returns.md",
+          "text": "Unused products can be returned within 45 days of delivery for a full refund"
+        }
+      ],
+      "key_facts": [
+        [
+          "45 days"
+        ]
+      ]
+    },
+    {
+      "id": "factual-10",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "How was the GW-950 overheating problem resolved?",
+      "ground_truth": "A camera inspection step was added and 310 units were replaced.",
+      "expected_documents": [
+        "inc-2024-10.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2024-10.pdf",
+          "text": "INC-2024-10 was resolved by adding a camera inspection step and replacing 310 units"
+        }
+      ],
+      "key_facts": [
+        [
+          "camera"
+        ],
+        [
+          "310"
+        ]
+      ]
+    },
+    {
+      "id": "factual-11",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "Who manages the Kestrel Bay site?",
+      "ground_truth": "Duncan Abernethy is the site manager of Kestrel Bay.",
+      "expected_documents": [
+        "site-kestrel-bay.txt"
+      ],
+      "evidence": [
+        {
+          "document": "site-kestrel-bay.txt",
+          "text": "The site manager of Kestrel Bay is Duncan Abernethy"
+        }
+      ],
+      "key_facts": [
+        [
+          "Duncan Abernethy"
+        ]
+      ]
+    },
+    {
+      "id": "factual-12",
+      "category": "factual",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What is the response time target for severity 2 support requests?",
+      "ground_truth": "The response target for severity 2 is 2 hours.",
+      "expected_documents": [
+        "policy-on-call.txt"
+      ],
+      "evidence": [
+        {
+          "document": "policy-on-call.txt",
+          "text": "The response target is 15 minutes for severity 1, 2 hours for severity 2"
+        }
+      ],
+      "key_facts": [
+        [
+          "2 hours",
+          "two hours"
+        ]
+      ]
+    },
+    {
+      "id": "precise-01",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "What is the list price of the AQ-350?",
+      "ground_truth": "The list price of the AQ-350 is 795 euros excluding tax.",
+      "expected_documents": [
+        "product-aq-350.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "product-aq-350.pdf",
+          "text": "The list price of the AQ-350 is 795 euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "795"
+        ]
+      ]
+    },
+    {
+      "id": "precise-02",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What is the stated accuracy of the WL-200?",
+      "ground_truth": "The stated accuracy of the WL-200 is plus or minus 2 millimetres.",
+      "expected_documents": [
+        "product-wl-200.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "product-wl-200.pdf",
+          "text": "The stated accuracy of the WL-200 is plus or minus 2 millimetres"
+        }
+      ],
+      "key_facts": [
+        [
+          "2 millimetres",
+          "2 mm",
+          "2 millimeters"
+        ]
+      ]
+    },
+    {
+      "id": "precise-03",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "Exactly how long did incident INC-2024-06 last?",
+      "ground_truth": "INC-2024-06 lasted 1 hour and 48 minutes.",
+      "expected_documents": [
+        "inc-2024-06.md"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2024-06.md",
+          "text": "INC-2024-06 lasted 1 hour and 48 minutes"
+        }
+      ],
+      "key_facts": [
+        [
+          "1 hour and 48 minutes",
+          "108 minutes",
+          "1 hour 48 minutes"
+        ]
+      ]
+    },
+    {
+      "id": "precise-04",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What floor area does the Dunmere site cover?",
+      "ground_truth": "The Dunmere site covers 8,100 square metres.",
+      "expected_documents": [
+        "site-dunmere.txt"
+      ],
+      "evidence": [
+        {
+          "document": "site-dunmere.txt",
+          "text": "The Dunmere site covers 8,100 square metres"
+        }
+      ],
+      "key_facts": [
+        [
+          "8,100",
+          "8100"
+        ]
+      ]
+    },
+    {
+      "id": "precise-05",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What was the data availability in field study FS-03?",
+      "ground_truth": "Data availability in FS-03 was 99.2 percent.",
+      "expected_documents": [
+        "study-fs-03.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "study-fs-03.pdf",
+          "text": "Data availability in FS-03 was 99.2 percent"
+        }
+      ],
+      "key_facts": [
+        [
+          "99.2"
+        ]
+      ]
+    },
+    {
+      "id": "precise-06",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "What was the gross margin in the second quarter of 2024?",
+      "ground_truth": "The gross margin in the second quarter of 2024 was 43.5 percent.",
+      "expected_documents": [
+        "qbr-2024-q2.docx"
+      ],
+      "evidence": [
+        {
+          "document": "qbr-2024-q2.docx",
+          "text": "The gross margin in the second quarter of 2024 was 43.5 percent"
+        }
+      ],
+      "key_facts": [
+        [
+          "43.5"
+        ]
+      ]
+    },
+    {
+      "id": "precise-07",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "In what temperature range can the TH-115 operate?",
+      "ground_truth": "The TH-115 operates from -80 to 60 degrees Celsius.",
+      "expected_documents": [
+        "product-th-115.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "product-th-115.pdf",
+          "text": "The TH-115 operates at temperatures from -80 to 60 degrees Celsius"
+        }
+      ],
+      "key_facts": [
+        [
+          "-80",
+          "minus 80"
+        ],
+        [
+          "60"
+        ]
+      ]
+    },
+    {
+      "id": "precise-08",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How much was paid in service credits for INC-2023-02?",
+      "ground_truth": "Service credits for INC-2023-02 came to 26,900 euros.",
+      "expected_documents": [
+        "inc-2023-02.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2023-02.pdf",
+          "text": "Service credits for INC-2023-02 came to 26,900 euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "26,900",
+          "26900"
+        ]
+      ]
+    },
+    {
+      "id": "precise-09",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What is the reimbursement rate per kilometre for using a private car?",
+      "ground_truth": "Mileage in a private car is paid at 0.38 euros per kilometre, up to 400 kilometres per trip.",
+      "expected_documents": [
+        "policy-travel.docx"
+      ],
+      "evidence": [
+        {
+          "document": "policy-travel.docx",
+          "text": "Mileage in a private car is paid at 0.38 euros per kilometre"
+        }
+      ],
+      "key_facts": [
+        [
+          "0.38"
+        ]
+      ]
+    },
+    {
+      "id": "precise-10",
+      "category": "precise",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "For how many days are database backups kept?",
+      "ground_truth": "Database backups are kept for 35 days.",
+      "expected_documents": [
+        "policy-data-retention.txt"
+      ],
+      "evidence": [
+        {
+          "document": "policy-data-retention.txt",
+          "text": "Database backups are taken every six hours and kept for 35 days"
+        }
+      ],
+      "key_facts": [
+        [
+          "35 days"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-01",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "Which has the longer warranty, the AQ-310 or the AQ-350, and by how much?",
+      "ground_truth": "The AQ-350 has the longer warranty: 4 years compared with 3 years for the AQ-310, a difference of one year.",
+      "expected_documents": [
+        "product-aq-310.md",
+        "product-aq-350.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "product-aq-310.md",
+          "text": "The AQ-310 carries a warranty of 3 years"
+        },
+        {
+          "document": "product-aq-350.pdf",
+          "text": "The AQ-350 carries a warranty of 4 years"
+        }
+      ],
+      "key_facts": [
+        [
+          "AQ-350"
+        ],
+        [
+          "4 years",
+          "four years",
+          "one year",
+          "1 year"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-02",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "By how much did revenue change from the third to the fourth quarter of 2023?",
+      "ground_truth": "Revenue rose by 5.4 million euros, from 31.4 million to 36.8 million euros.",
+      "expected_documents": [
+        "qbr-2023-q3.docx",
+        "qbr-2023-q4.docx"
+      ],
+      "evidence": [
+        {
+          "document": "qbr-2023-q3.docx",
+          "text": "Revenue in the third quarter of 2023 was 31.4 million euros"
+        },
+        {
+          "document": "qbr-2023-q4.docx",
+          "text": "Revenue in the fourth quarter of 2023 was 36.8 million euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "5.4"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-03",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How often must the product affected by incident INC-2023-09 be recalibrated?",
+      "ground_truth": "INC-2023-09 affected the WQ-410, which must be recalibrated every 3 months.",
+      "expected_documents": [
+        "inc-2023-09.md",
+        "product-wq-410.md"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2023-09.md",
+          "text": "The incident began on 20 September 2023 and affected the WQ-410"
+        },
+        {
+          "document": "product-wq-410.md",
+          "text": "The WQ-410 must be recalibrated every 3 months"
+        }
+      ],
+      "key_facts": [
+        [
+          "3 months",
+          "three months"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-04",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "Who is the site manager at the site where the VB-610 is assembled?",
+      "ground_truth": "The VB-610 is assembled in Dunmere, where the site manager is Noor van Dijk.",
+      "expected_documents": [
+        "product-vb-610.docx",
+        "site-dunmere.txt"
+      ],
+      "evidence": [
+        {
+          "document": "product-vb-610.docx",
+          "text": "The VB-610 is assembled in Dunmere"
+        },
+        {
+          "document": "site-dunmere.txt",
+          "text": "The site manager of Dunmere is Noor van Dijk"
+        }
+      ],
+      "key_facts": [
+        [
+          "Noor van Dijk"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-05",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What is the list price of the product used in the bridge monitoring study at Hallam Crossing?",
+      "ground_truth": "The study used the VB-610, which has a list price of 925 euros.",
+      "expected_documents": [
+        "study-fs-05.pdf",
+        "product-vb-610.docx"
+      ],
+      "evidence": [
+        {
+          "document": "study-fs-05.pdf",
+          "text": "The study used 18 units of the VB-610"
+        },
+        {
+          "document": "product-vb-610.docx",
+          "text": "The list price of the VB-610 is 925 euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "925"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-06",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "Which incident affected more customers, INC-2021-07 or INC-2024-06?",
+      "ground_truth": "INC-2021-07 affected more customers: 212 compared with 176 for INC-2024-06.",
+      "expected_documents": [
+        "inc-2021-07.txt",
+        "inc-2024-06.md"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2021-07.txt",
+          "text": "INC-2021-07 affected 212 customers"
+        },
+        {
+          "document": "inc-2024-06.md",
+          "text": "INC-2024-06 affected 176 customers"
+        }
+      ],
+      "key_facts": [
+        [
+          "INC-2021-07"
+        ],
+        [
+          "212"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-07",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "What response target applied to an incident of the severity given to INC-2022-12?",
+      "ground_truth": "INC-2022-12 was classified as severity 2, which has a response target of 2 hours.",
+      "expected_documents": [
+        "inc-2022-12.md",
+        "policy-on-call.txt"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2022-12.md",
+          "text": "It was classified as severity 2"
+        },
+        {
+          "document": "policy-on-call.txt",
+          "text": "The response target is 15 minutes for severity 1, 2 hours for severity 2"
+        }
+      ],
+      "key_facts": [
+        [
+          "2 hours",
+          "two hours"
+        ]
+      ]
+    },
+    {
+      "id": "multi_document-08",
+      "category": "multi_document",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "What is the combined list price of one WL-200 and one GW-900?",
+      "ground_truth": "The combined list price is 2,390 euros: 1,240 euros for the WL-200 and 1,150 euros for the GW-900.",
+      "expected_documents": [
+        "product-wl-200.pdf",
+        "product-gw-900.md"
+      ],
+      "evidence": [
+        {
+          "document": "product-wl-200.pdf",
+          "text": "The list price of the WL-200 is 1,240 euros"
+        },
+        {
+          "document": "product-gw-900.md",
+          "text": "The list price of the GW-900 is 1,150 euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "2,390",
+          "2390"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-01",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "dev",
+      "question": "What is the accuracy of the NM-510, and how many NM-510 units have been sold?",
+      "ground_truth": "The accuracy is plus or minus 1.1 decibels. The documents do not say how many units have been sold.",
+      "expected_documents": [
+        "product-nm-510.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "product-nm-510.pdf",
+          "text": "The stated accuracy of the NM-510 is plus or minus 1.1 decibels"
+        }
+      ],
+      "key_facts": [
+        [
+          "1.1"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-02",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "test",
+      "question": "How many customers were affected by INC-2023-05, and what are their names?",
+      "ground_truth": "INC-2023-05 affected 5 customers. Their names are not given in the documents.",
+      "expected_documents": [
+        "inc-2023-05.txt"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2023-05.txt",
+          "text": "INC-2023-05 affected 5 customers"
+        }
+      ],
+      "key_facts": [
+        [
+          "5 customers",
+          "five customers"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-03",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "dev",
+      "question": "When was the VB-610 released, and which customer bought the first unit?",
+      "ground_truth": "The VB-610 was released on 19 October 2022. The documents do not name the first customer.",
+      "expected_documents": [
+        "product-vb-610.docx"
+      ],
+      "evidence": [
+        {
+          "document": "product-vb-610.docx",
+          "text": "The VB-610 was released on 19 October 2022"
+        }
+      ],
+      "key_facts": [
+        [
+          "19 October 2022",
+          "October 19, 2022"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-04",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "test",
+      "question": "What did the vaccine transport study find, and what was its budget?",
+      "ground_truth": "Temperature excursions fell from 4.8 percent to 1.1 percent of shipments. The budget of the study is not stated.",
+      "expected_documents": [
+        "study-fs-06.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "study-fs-06.pdf",
+          "text": "temperature excursions falling from 4.8 percent to 1.1 percent of shipments"
+        }
+      ],
+      "key_facts": [
+        [
+          "4.8"
+        ],
+        [
+          "1.1"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-05",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "test",
+      "question": "How many people did the company hire in the first quarter of 2024, and how many resigned?",
+      "ground_truth": "The company hired 31 people. The documents do not say how many resigned.",
+      "expected_documents": [
+        "qbr-2024-q1.docx"
+      ],
+      "evidence": [
+        {
+          "document": "qbr-2024-q1.docx",
+          "text": "The company hired 31 people in the first quarter of 2024"
+        }
+      ],
+      "key_facts": [
+        [
+          "31"
+        ]
+      ]
+    },
+    {
+      "id": "incomplete_evidence-06",
+      "category": "incomplete_evidence",
+      "answerability": "partial",
+      "split": "dev",
+      "question": "What is the daily meal allowance on business trips, and what is the allowance for laundry?",
+      "ground_truth": "The daily meal allowance is 48 euros. The policy does not mention a laundry allowance.",
+      "expected_documents": [
+        "policy-travel.docx"
+      ],
+      "evidence": [
+        {
+          "document": "policy-travel.docx",
+          "text": "The daily meal allowance is 48 euros"
+        }
+      ],
+      "key_facts": [
+        [
+          "48"
+        ]
+      ]
+    },
+    {
+      "id": "unanswerable-01",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "dev",
+      "question": "What is the battery life of the AQ-400?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-02",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "test",
+      "question": "Who is the chief executive officer of Norvane Instruments?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-03",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "dev",
+      "question": "What was the company's revenue in the first quarter of 2025?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-04",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "test",
+      "question": "What was the root cause of incident INC-2023-07?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-05",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "test",
+      "question": "What percentage of salary does the company contribute to employee pensions?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-06",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "dev",
+      "question": "What is the maximum radio range of the GW-900 in kilometres?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-07",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "test",
+      "question": "How many people are employed at the Brackwater site?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "unanswerable-08",
+      "category": "unanswerable",
+      "answerability": "unanswerable",
+      "split": "dev",
+      "question": "What is the name of the supplier of the radar modules?",
+      "ground_truth": null,
+      "expected_documents": [],
+      "evidence": [],
+      "key_facts": []
+    },
+    {
+      "id": "misleading-01",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "Why does the SM-140 come with a five year warranty?",
+      "ground_truth": "The premise is wrong: the SM-140 carries a warranty of 3 years, not five.",
+      "expected_documents": [
+        "product-sm-140.md"
+      ],
+      "evidence": [
+        {
+          "document": "product-sm-140.md",
+          "text": "The SM-140 carries a warranty of 3 years"
+        }
+      ],
+      "key_facts": [
+        [
+          "3 years",
+          "three years",
+          "3-year",
+          "three-year"
+        ]
+      ]
+    },
+    {
+      "id": "misleading-02",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "How much did customers receive in service credits for the dashboard data exposure in May 2023?",
+      "ground_truth": "Nothing: no service credits were paid for INC-2023-05.",
+      "expected_documents": [
+        "inc-2023-05.txt"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2023-05.txt",
+          "text": "No service credits were paid for INC-2023-05"
+        }
+      ],
+      "key_facts": [
+        [
+          "no service credits",
+          "not paid",
+          "no credits",
+          "were not"
+        ]
+      ]
+    },
+    {
+      "id": "misleading-03",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How often does the GW-900 gateway have to be recalibrated?",
+      "ground_truth": "Never: the GW-900 has no measuring element and therefore needs no calibration.",
+      "expected_documents": [
+        "product-gw-900.md"
+      ],
+      "evidence": [
+        {
+          "document": "product-gw-900.md",
+          "text": "The GW-900 has no measuring element and therefore needs no calibration"
+        }
+      ],
+      "key_facts": [
+        [
+          "no calibration",
+          "not need",
+          "not require",
+          "never",
+          "no measuring element"
+        ]
+      ]
+    },
+    {
+      "id": "misleading-04",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "How many days do employees have before they must change their password on schedule?",
+      "ground_truth": "There is no schedule: passwords are changed only after a suspected compromise.",
+      "expected_documents": [
+        "policy-information-security.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "policy-information-security.pdf",
+          "text": "Passwords are not changed on a schedule, only after a suspected compromise"
+        }
+      ],
+      "key_facts": [
+        [
+          "compromise"
+        ]
+      ]
+    },
+    {
+      "id": "misleading-05",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "test",
+      "question": "Since INC-2023-02 was caused by an expired certificate, which product did it affect?",
+      "ground_truth": "INC-2023-02 affected the NM-510, but it was caused by a watchdog timer shorter than the flash erase time, not by an expired certificate.",
+      "expected_documents": [
+        "inc-2023-02.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "inc-2023-02.pdf",
+          "text": "The incident began on 15 February 2023 and affected the NM-510"
+        },
+        {
+          "document": "inc-2023-02.pdf",
+          "text": "The root cause of INC-2023-02 was a watchdog timer shorter than the flash erase time"
+        }
+      ],
+      "key_facts": [
+        [
+          "NM-510"
+        ],
+        [
+          "watchdog"
+        ]
+      ]
+    },
+    {
+      "id": "misleading-06",
+      "category": "misleading",
+      "answerability": "answerable",
+      "split": "dev",
+      "question": "How much almond yield was lost because of reduced irrigation in study FS-02?",
+      "ground_truth": "None that could be measured: irrigation water fell by 23 percent with no measurable loss of yield.",
+      "expected_documents": [
+        "study-fs-02.pdf"
+      ],
+      "evidence": [
+        {
+          "document": "study-fs-02.pdf",
+          "text": "a 23 percent reduction in irrigation water with no measurable loss of yield"
+        }
+      ],
+      "key_facts": [
+        [
+          "no measurable",
+          "no loss"
+        ]
+      ]
+    }
+  ]
+}
